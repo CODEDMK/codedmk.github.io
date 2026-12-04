@@ -9,7 +9,6 @@ nav_order: 1
 
 Check my [Google Scholar profile](https://scholar.google.com.hk/citations?user=Bu6Z4zoAAAAJ&hl=zh-CN) for more information!
 
-# First Author
 <ul class="pub-list">
 {% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.buildenv.2026.115463" target="_blank" rel="noopener">Configurable temperature and humidity compromise for demand limiting control of building cooling systems</a>  
@@ -50,6 +49,24 @@ SCI Q1 IF=9.1|https://www.sciencedirect.com/journal/renewable-energy
 {% endcapture %}
 {% include pub-item.html venue="Renewable Energy" year="2026" cover="/assets/img/RE.jpg" content=pub %}
 
+{% capture pub %}
+<a class="pub-title" href="https://doi.org/10.1002/wene.70029" target="_blank" rel="noopener">An overview of artificial intelligence and machine learning approaches for building energy analysis, characterization, control, and grid support services provision</a>  
+Jack S. Bryant, Hangxin Li, Nawanjana Maheepala, Xiaoyu Lin, **<span class="author-highlight">Mingkun Dai</span>**, Binglong Han, Robin Guan, Lasantha Meegahapola, Shengwei Wang, Dilan Robert, Liuping Wang, and Fu Xiao. 
+{% include pub-links.html links="
+SCI Q2 IF=6.0|https://wires.onlinelibrary.wiley.com/journal/2041840x
+" %}
+{% endcapture %}
+{% include pub-item.html venue="WIREs Energy and Environment" year="2026" cover="/assets/img/WIRE.jpg" content=pub %}
+
+{% capture pub %}
+<a class="pub-title" href="https://doi.org/10.1016/j.apenergy.2026.127924" target="_blank" rel="noopener">Multi-timescale rolling optimization coordinating heterogeneous EV and building load flexibility in community energy systems with NGBoost-based renewable forecast</a>  
+Hong Tang, Wenke Zou, **<span class="author-highlight">Mingkun Dai</span>**, Shengwei Wang, and Maomao Hu. 
+{% include pub-links.html links="
+SCI Q1 IF=12.2|https://www.sciencedirect.com/journal/applied-energy
+" %}
+{% endcapture %}
+{% include pub-item.html venue="Applied Energy" year="2026" cover="/assets/img/AE.jpg" content=pub %}
+  
 {% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.rser.2025.116140" target="_blank" rel="noopener">Cooling management and control of buildings for unlocking demand flexibility: A comprehensive review on the objectives, objects and methods</a>  
 **<span class="author-highlight">Mingkun Dai</span>**, Hangxin Li, and Shengwei Wang. 
@@ -129,40 +146,6 @@ SCI Q1 IF=12.2|https://www.sciencedirect.com/journal/applied-energy
 {% include pub-item.html venue="Applied Energy" year="2023" cover="/assets/img/AE.jpg" content=pub %}
 
 {% capture pub %}
-<a class="pub-title" href="https://doi.org/10.1016/j.jobe.2020.101499" target="_blank" rel="noopener">Causes of low delta-T syndrome for chilled water systems in buildings</a>  
-**<span class="author-highlight">Mingkun Dai</span>**, Xing Lu, and Peng Xu. 
-<details markdown="block">
-<summary>Abstract</summary>
-Low delta-T syndrome is recognized as a typical technical problem in many chilled water systems. This syndrome typically increases the energy consumption of chilled water pumps, decreases system overall operating efficiency, and undermines occupant comfort. Although low delta-T syndrome has been widely discussed in theoretical and practical studies, these studies were not focused on systematic summaries that describe underlying reasons for the syndrome. In this study, causes of the syndrome in buildings are investigated comprehensively, through both qualitative and quantitative analyses. Firstly, a qualitative research is conducted on all issues that may cause low delta-T syndrome from three aspects, which are causes related to terminals, hydronic system design and construction, and local controls. Subsequently, a simulation platform that can simulate the dynamic features of the chilled water system is built to quantitatively analyze the effects of these causes. Finally, different causes of low delta-T syndrome are introduced into the simulation platform and the effects are analyzed. The simulation results indicate that the issues summarized all have effects on the appearance of low delta-T syndrome and increase the pump energy consumption to varying degrees. The poor valve authority and control failure of the valves are major causes for severe low delta-T syndrome.
-</details>
-{% include pub-links.html links="
-SCI Q1 IF=8.1|https://www.sciencedirect.com/journal/journal-of-building-engineering
-" %}
-{% endcapture %}
-{% include pub-item.html venue="Journal of Building Engineering" year="2020" cover="/assets/img/JOBE.jpg" content=pub %}
-</ul>
-
-# Co-Author
-<ul class="pub-list">
-{% capture pub %}
-<a class="pub-title" href="https://doi.org/10.1016/j.apenergy.2026.127924" target="_blank" rel="noopener">Multi-timescale rolling optimization coordinating heterogeneous EV and building load flexibility in community energy systems with NGBoost-based renewable forecast</a>  
-Hong Tang, Wenke Zou, **<span class="author-highlight">Mingkun Dai</span>**, Shengwei Wang, and Maomao Hu. 
-{% include pub-links.html links="
-SCI Q1 IF=12.2|https://www.sciencedirect.com/journal/applied-energy
-" %}
-{% endcapture %}
-{% include pub-item.html venue="Applied Energy" year="2026" cover="/assets/img/AE.jpg" content=pub %}
-
-{% capture pub %}
-<a class="pub-title" href="https://doi.org/10.1002/wene.70029" target="_blank" rel="noopener">An overview of artificial intelligence and machine learning approaches for building energy analysis, characterization, control, and grid support services provision</a>  
-Jack S. Bryant, Hangxin Li, Nawanjana Maheepala, Xiaoyu Lin, **<span class="author-highlight">Mingkun Dai</span>**, Binglong Han, Robin Guan, Lasantha Meegahapola, Shengwei Wang, Dilan Robert, Liuping Wang, and Fu Xiao. 
-{% include pub-links.html links="
-SCI Q2 IF=6.0|https://wires.onlinelibrary.wiley.com/journal/2041840x
-" %}
-{% endcapture %}
-{% include pub-item.html venue="WIREs Energy and Environment" year="2026" cover="/assets/img/WIRE.jpg" content=pub %}
-
-{% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.buildenv.2023.110149" target="_blank" rel="noopener">Physics-informed neural networks for building thermal modeling and demand response control </a>  
 Yongbao Chen, Qiguo Yang, Zhe Chen, Chengchu Yan, Shu Zeng, and **<span class="author-highlight">Mingkun Dai</span>**. 
 {% include pub-links.html links="
@@ -181,6 +164,20 @@ SCI Q1 IF=8.4|https://www.sciencedirect.com/journal/building-and-environment
 {% include pub-item.html venue="Building and Environment" year="2021" cover="/assets/img/BAE.jpg" content=pub %}
 
 {% capture pub %}
+<a class="pub-title" href="https://doi.org/10.1016/j.jobe.2020.101499" target="_blank" rel="noopener">Causes of low delta-T syndrome for chilled water systems in buildings</a>  
+**<span class="author-highlight">Mingkun Dai</span>**, Xing Lu, and Peng Xu. 
+<details markdown="block">
+<summary>Abstract</summary>
+Low delta-T syndrome is recognized as a typical technical problem in many chilled water systems. This syndrome typically increases the energy consumption of chilled water pumps, decreases system overall operating efficiency, and undermines occupant comfort. Although low delta-T syndrome has been widely discussed in theoretical and practical studies, these studies were not focused on systematic summaries that describe underlying reasons for the syndrome. In this study, causes of the syndrome in buildings are investigated comprehensively, through both qualitative and quantitative analyses. Firstly, a qualitative research is conducted on all issues that may cause low delta-T syndrome from three aspects, which are causes related to terminals, hydronic system design and construction, and local controls. Subsequently, a simulation platform that can simulate the dynamic features of the chilled water system is built to quantitatively analyze the effects of these causes. Finally, different causes of low delta-T syndrome are introduced into the simulation platform and the effects are analyzed. The simulation results indicate that the issues summarized all have effects on the appearance of low delta-T syndrome and increase the pump energy consumption to varying degrees. The poor valve authority and control failure of the valves are major causes for severe low delta-T syndrome.
+</details>
+{% include pub-links.html links="
+SCI Q1 IF=8.1|https://www.sciencedirect.com/journal/journal-of-building-engineering
+" %}
+{% endcapture %}
+{% include pub-item.html venue="Journal of Building Engineering" year="2020" cover="/assets/img/JOBE.jpg" content=pub %}
+</ul>
+
+{% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.energy.2019.02.062" target="_blank" rel="noopener">Building heating and cooling load under different neighbourhood forms: Assessing the effect of external convective heat transfer</a>  
 Pengyuan Shen, **<span class="author-highlight">Mingkun Dai</span>**, Peng Xu, and Wei Dong. 
 {% include pub-links.html links="
@@ -188,19 +185,4 @@ SCI Q1 IF=10.1|https://www.sciencedirect.com/journal/energy
 " %}
 {% endcapture %}
 {% include pub-item.html venue="Energy" year="2019" cover="/assets/img/ENG.jpg" content=pub %}
-</ul>
-
-# Corresponding Author (in progress)
-<ul class="pub-list">
-{% capture pub %}
-<a class="pub-title" href="https://arxiv.org/abs/example6" target="_blank" rel="noopener"> </a>  
-**<span class="author-highlight"></span>**  
-**<font color="red"></font>**
-{% include pub-links.html links="
-Preprint|https://arxiv.org/abs/example6|paper
-Slides|/files/slides_presentation3.pdf|slides
-Video|https://youtube.com/watch?v=example|video
-" %}
-{% endcapture %}
-{% include pub-item.html venue="" year="" content=pub %}
 </ul>
