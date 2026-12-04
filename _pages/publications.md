@@ -78,7 +78,7 @@ Demand flexibility and building-grid interaction have become increasingly import
 SCI Q1 IF=18.0|https://www.sciencedirect.com/journal/renewable-and-sustainable-energy-reviews
 " %}
 {% endcapture %}
-{% include pub-item.html venue="Renewable and Sustainable Energy Reviews" year="2026" cover="/assets/img/RSER.jpg" content=pub %}
+{% include pub-item.html venue="Renewable and Sustainable Energy Reviews" year="2025" cover="/assets/img/RSER.jpg" content=pub %}
 
 {% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.energy.2024.133858" target="_blank" rel="noopener">Development and implementation of supply-based feedback controls for energy-efficient and grid-interactive cooling management over entire building daily cycle</a>  
