@@ -5,7 +5,7 @@ permalink: /publications/
 nav: true
 nav_order: 1
 ---
-**<font color="black">I have published over 10 papers in top-tier international journals and conference proceedings in the fields of energy, environment, and buildings, with a total of over 700 citations</font>**. 
+**<font color="black">I have published over 10 papers in top-tier international journals and conference proceedings in the fields of energy, environment, and buildings, with a total of over 800 citations</font>**. 
 
 Check my [Google Scholar profile](https://scholar.google.com.hk/citations?user=Bu6Z4zoAAAAJ&hl=zh-CN) for more information!
 
@@ -175,7 +175,6 @@ SCI Q1 IF=8.1|https://www.sciencedirect.com/journal/journal-of-building-engineer
 " %}
 {% endcapture %}
 {% include pub-item.html venue="Journal of Building Engineering" year="2020" cover="/assets/img/JOBE.jpg" content=pub %}
-</ul>
 
 {% capture pub %}
 <a class="pub-title" href="https://doi.org/10.1016/j.energy.2019.02.062" target="_blank" rel="noopener">Building heating and cooling load under different neighbourhood forms: Assessing the effect of external convective heat transfer</a>  
