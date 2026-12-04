@@ -8,6 +8,7 @@ nav_order: 4
 
 ## Invited Talks
 <ul class="news-list-lite">
+  <li><span class="news-date">Nov 2026</span><span><strong style="color: #7C3AED;">Artificial intelligence empowers building energy management and control</strong> 2026 Conference on Building and Simulation - Building Simulation in the Age of Al, Shanghai, China.</span></li>
   <li><span class="news-date">Dec 2025</span><span><strong style="color: #7C3AED;">Knowledge integrated data-driven model for detecting building energy flexibility.</strong> IEEE International Conference on Energy Technologies for Future Grids 2025, Wollongong, Australia.</span></li>
   <li><span class="news-date">Aug 2025</span><span><strong style="color: #7C3AED;">AI-driven model for building cooling load prediction.</strong> Global AI Challenge for Building E&M Facilities, Electrical and Mechanical Services Department, Hong Kong.</span></li>
   <li><span class="news-date">Jan 2025</span><span><strong style="color: #7C3AED;">A hierarchical optimal control strategy of cooling system for building demand limiting.</strong> First International Conference on Digital Intelligence for Energy Systems, Hong Kong.</span></li>
