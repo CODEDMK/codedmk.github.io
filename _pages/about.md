@@ -49,7 +49,7 @@ Sep 2021~Aug 2024 **A fast demand response control strategy for large building a
 
 Oct 2019~Mar 2021 **Fault Detection and Diagnosis of Rail Vehicle’s Air-Conditioning System** (Core project coordinator)
 
-# Professional Services (in progress)
+# Professional Services
 **Professional Memberships**: Member of the International Building Performance Simulation Association (IBPSA). Member of the International Society of Energy and Built Environment (ISEBE).
 
 **Academic Service**: Scientific committee member and section chair for academic conferences (e.g., International Conference on Digital Intelligence for Energy Systems). Guest editor for journal special issue (e.g., Buildings).
