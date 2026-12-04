@@ -52,6 +52,6 @@ Oct 2019~Mar 2021 **Fault Detection and Diagnosis of Rail Vehicle’s Air-Condit
 # Professional Services (in progress)
 **Professional Memberships**: Member of the International Building Performance Simulation Association (IBPSA). Member of the International Society of Energy and Built Environment (ISEBE).
 
-**Academic Service**: Scientific committee member and section chair for Second International Conference on Digital Intelligence for Energy Systems (ICDIES 2026), Guest editor for journal special issue.
+**Academic Service**: Scientific committee member and section chair for academic conferences (e.g., International Conference on Digital Intelligence for Energy Systems). Guest editor for journal special issue (e.g., Buildings).
 
-**Journal Reviewing**: Science and technology for the built environment, Advanced Engineering Informatics, Energy for Sustainable Development, Energies, Sustainability.
+**Journal Reviewing**: Science and technology for the built environment, Advanced Engineering Informatics, Energy for Sustainable Development, Energies, Sustainability, Buildings, Biomimetics, etc.
